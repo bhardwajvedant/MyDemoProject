@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: demoProject
+  datasource:
+    url: jdbc:h2:mem:chatdb
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database-platform: org.hibernate.dialect.H2Dialect
+
+anthropic:
+  api-key: ${ANTHROPIC_API_KEY}
+  system-prompt: "You are a helpful and friendly assistant."
